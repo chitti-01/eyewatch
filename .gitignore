@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.log
+*.local
+
+# Duplicate / temporary local model and debug artifacts
+/EyeWatch_Final_Model.keras
+backend/models/*.backup.keras
+backend/training/data/
+backend/test_face.jpg
+backend/audit/original_notebook_dump.txt
+backend/audit/landmark_crop_debug.jpg
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

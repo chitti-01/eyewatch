@@ -1,0 +1,38 @@
+{
+  "train/no_yawn": {
+    "total": 616,
+    "mouth_crops": 612,
+    "failed": 4,
+    "statuses": {
+      "ok": 612,
+      "no_face": 4
+    }
+  },
+  "train/yawn": {
+    "total": 617,
+    "mouth_crops": 606,
+    "failed": 11,
+    "statuses": {
+      "ok": 606,
+      "no_face": 11
+    }
+  },
+  "test/no_yawn": {
+    "total": 109,
+    "mouth_crops": 108,
+    "failed": 1,
+    "statuses": {
+      "ok": 108,
+      "no_face": 1
+    }
+  },
+  "test/yawn": {
+    "total": 106,
+    "mouth_crops": 103,
+    "failed": 3,
+    "statuses": {
+      "ok": 103,
+      "no_face": 3
+    }
+  }
+}

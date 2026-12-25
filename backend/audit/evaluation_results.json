@@ -1,0 +1,82 @@
+{
+  "eye_cnn": {
+    "accuracy": 0.9678899082568807,
+    "confusion_matrix": [
+      [
+        106,
+        3
+      ],
+      [
+        4,
+        105
+      ]
+    ],
+    "classification_report": {
+      "Closed": {
+        "precision": 0.9636363636363636,
+        "recall": 0.9724770642201835,
+        "f1-score": 0.9680365296803652,
+        "support": 109.0
+      },
+      "Open": {
+        "precision": 0.9722222222222222,
+        "recall": 0.963302752293578,
+        "f1-score": 0.967741935483871,
+        "support": 109.0
+      },
+      "accuracy": 0.9678899082568807,
+      "macro avg": {
+        "precision": 0.9679292929292929,
+        "recall": 0.9678899082568808,
+        "f1-score": 0.9678892325821181,
+        "support": 218.0
+      },
+      "weighted avg": {
+        "precision": 0.9679292929292929,
+        "recall": 0.9678899082568807,
+        "f1-score": 0.9678892325821182,
+        "support": 218.0
+      }
+    }
+  },
+  "yawn_cnn": {
+    "accuracy": 0.995260663507109,
+    "confusion_matrix": [
+      [
+        107,
+        1
+      ],
+      [
+        0,
+        103
+      ]
+    ],
+    "classification_report": {
+      "no_yawn": {
+        "precision": 1.0,
+        "recall": 0.9907407407407407,
+        "f1-score": 0.9953488372093023,
+        "support": 108.0
+      },
+      "yawn": {
+        "precision": 0.9903846153846154,
+        "recall": 1.0,
+        "f1-score": 0.9951690821256038,
+        "support": 103.0
+      },
+      "accuracy": 0.995260663507109,
+      "macro avg": {
+        "precision": 0.9951923076923077,
+        "recall": 0.9953703703703703,
+        "f1-score": 0.995258959667453,
+        "support": 211.0
+      },
+      "weighted avg": {
+        "precision": 0.9953062340503099,
+        "recall": 0.995260663507109,
+        "f1-score": 0.9952610894670229,
+        "support": 211.0
+      }
+    }
+  }
+}
